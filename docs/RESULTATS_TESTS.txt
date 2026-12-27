@@ -1,0 +1,27 @@
+NETMONITOR PRO — TESTS EFFECTIVEMENT EXÉCUTÉS
+Mode démonstration / H2 / Chromium
+
+PASS | Accès anonyme refusé (401)
+PASS | Mot de passe incorrect refusé (401)
+PASS | Authentification administrateur
+PASS | Observateur autorisé en lecture, mutation refusée (403)
+PASS | Protection CSRF
+PASS | Données de démonstration, KPI et alertes
+PASS | Ajout équipement (201)
+PASS | IP dupliquée refusée (409)
+PASS | IP invalide refusée (400)
+PASS | Modification équipement
+PASS | Collecte et historique
+PASS | Suppression et historique associé
+PASS | Prise en charge incident
+PASS | Clôture incident
+PASS | Export CSV
+PASS | Interface : connexion et tableau de bord
+PASS | Interface : ajout et inventaire
+PASS | Interface : recherche et modification
+PASS | Interface : suppression
+PASS | Interface : incidents, rapport et PDF
+PASS | Aucune exception JavaScript détectée
+PASS | Déconnexion et invalidation de session
+
+22 vérifications réussies.

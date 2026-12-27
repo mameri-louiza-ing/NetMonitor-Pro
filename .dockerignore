@@ -1,0 +1,7 @@
+frontend/node_modules
+backend/target
+data
+docs/captures
+dist
+.git
+.env

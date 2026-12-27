@@ -1,0 +1,10 @@
+.idea/
+*.iml
+frontend/node_modules/
+backend/target/
+data/
+*.mv.db
+*.trace.db
+.env
+*.log
+__pycache__/
